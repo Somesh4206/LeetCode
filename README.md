@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/Somesh4206/LeetCode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/Somesh4206/LeetCode/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/Somesh4206/LeetCode/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Somesh4206/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Somesh4206/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/Somesh4206/LeetCode/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/Somesh4206/LeetCode/tree/master/3904-smallest-stable-index-ii) |
@@ -106,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/Somesh4206/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [2996-smallest-missing-integer-greater-than-sequential-prefix-sum](https://github.com/Somesh4206/LeetCode/tree/master/2996-smallest-missing-integer-greater-than-sequential-prefix-sum) |
 | [3731-find-missing-elements](https://github.com/Somesh4206/LeetCode/tree/master/3731-find-missing-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Somesh4206/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Somesh4206/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Hash Table
 |  |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/Somesh4206/LeetCode/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/Somesh4206/LeetCode/tree/master/2029-stone-game-ix) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Somesh4206/LeetCode/tree/master/3348-smallest-divisible-digit-product-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Somesh4206/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3870-count-commas-in-range](https://github.com/Somesh4206/LeetCode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/Somesh4206/LeetCode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Somesh4206/LeetCode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -175,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Somesh4206/LeetCode/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/Somesh4206/LeetCode/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/Somesh4206/LeetCode/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Somesh4206/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Somesh4206/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Number Theory
 |  |
