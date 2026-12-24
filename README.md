@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Somesh4206/LeetCode/tree/master/0043-multiply-strings) |
+| [0319-bulb-switcher](https://github.com/Somesh4206/LeetCode/tree/master/0319-bulb-switcher) |
 | [1201-ugly-number-iii](https://github.com/Somesh4206/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1510-stone-game-iv](https://github.com/Somesh4206/LeetCode/tree/master/1510-stone-game-iv) |
 | [1872-stone-game-viii](https://github.com/Somesh4206/LeetCode/tree/master/1872-stone-game-viii) |
@@ -359,4 +360,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/Somesh4206/LeetCode/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Somesh4206/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
